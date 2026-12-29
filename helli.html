@@ -2,18 +2,66 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My First Website</title>
+    <title>My Personal Website</title>
+
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            margin: 50px auto;
+            width: 70%;
+            border-radius: 15px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website</h1>
+    <div class="box">
 
-    <p>Hello! My name is Udesh.</p>
+        <h1>Welcome to My Website</h1>
 
-    <h2>My Skills</h2>
-    <p>I am learning Python, Java and HTML.</p>
+        <h2>Hello! I am Udesh</h2>
 
-    <button>Click Me</button>
+        <p>I am a Computer Science student.</p>
+
+        <h2>My Skills</h2>
+
+        <ul>
+            <li>Python</li>
+            <li>Java</li>
+            <li>HTML</li>
+            <li>Git and GitHub</li>
+        </ul>
+
+        <h2>My Hobbies</h2>
+
+        <p>Learning coding and developing projects.</p>
+
+        <button onclick="alert('Welcome to my website!')">
+            Click Me
+        </button>
+
+    </div>
 
 </body>
 </html>
